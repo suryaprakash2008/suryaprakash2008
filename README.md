@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Surya Prakash 👋
 
-<!--
-**suryaprakash2008/suryaprakash2008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Engineering Diploma Student
 
-Here are some ideas to get you started:
+## About Me
+- 🎓 Diploma in Computer Engineering
+- 💻 Interested in web development
+- 🌱 Currently learning Python, Flask and JavaScript
+- 🚀 Building a Student FAQ Chatbot
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+- Python
+- HTML, CSS, JavaScript
+- Flask
+- Git and GitHub
+
+## My Projects
+### Student FAQ Chatbot
+A student-focused chatbot that answers frequently
+asked academic questions.
+
+## Languages
+- Tamil
+- English
